@@ -113,6 +113,16 @@
     .fit-card h3{font-family:var(--serif);font-size:1.4rem;font-weight:400;margin-bottom:.7rem;}
     .fit-card p{color:var(--muted);font-size:.92rem;line-height:1.8;}
 
+    .start-lead{color:var(--muted);max-width:68ch;line-height:1.85;margin-bottom:1.6rem;}
+    .reads{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;}
+    .read{border:1px solid var(--line);border-radius:20px;padding:1.8rem;background:var(--surface);display:flex;flex-direction:column;gap:.6rem;transition:border-color var(--ease),transform var(--ease);}
+    .read:hover{border-color:var(--primary);transform:translateY(-1px);}
+    .read-src{font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--primary);}
+    .read h3{font-family:var(--serif);font-size:1.4rem;font-weight:400;line-height:1.15;}
+    .read p{color:var(--muted);font-size:.92rem;line-height:1.75;}
+    .read-go{margin-top:auto;padding-top:.4rem;font-size:.85rem;font-weight:600;color:var(--primary);}
+    .start-after{margin-top:1.25rem;color:var(--muted);font-size:.92rem;}
+
     .quote-divider{max-width:680px;margin:0 auto;padding:0 2rem 4rem;text-align:center;}
     .quote-divider blockquote{font-family:var(--serif);font-size:clamp(1.3rem,2.4vw,1.9rem);font-style:italic;color:var(--muted);line-height:1.45;border:none;padding:0;}
     .quote-divider blockquote::before{content:'';display:block;width:32px;height:2px;background:var(--primary);border-radius:2px;margin:0 auto 1.5rem;}
@@ -140,7 +150,7 @@
     @media(max-width:900px){
       .book-hero{grid-template-columns:1fr;gap:2.5rem;padding-top:2.5rem;}
       .book-cover{order:-1;max-width:260px;}
-      .parts,.fit{grid-template-columns:1fr;}
+      .parts,.fit,.reads{grid-template-columns:1fr;}
     }
 
     /* Hamburguesa */
@@ -273,6 +283,27 @@
       <p>Buscas empezar de cero. Tampoco es teoría de valoración ni un libro de fiscalidad.</p>
     </div>
   </div>
+</section>
+
+<section class="sec" id="empezar-de-cero">
+  <div class="sec-k">Lecturas previas</div>
+  <h2>¿Empiezas desde cero?</h2>
+  <p class="start-lead">Este libro está pensado para quien ya tiene una base en opciones: sabe qué es una call y una put, cómo se forma la prima y qué son las garantías. Si todavía no es tu caso, te recomiendo empezar por dos textos gratuitos, publicados por el supervisor y por el propio mercado español.</p>
+  <div class="reads">
+    <a class="read" href="https://internet.cnmv.es/DocPortal/Publicaciones/Guias/G02_OOFF.pdf" target="_blank" rel="noopener">
+      <span class="read-src">CNMV · PDF</span>
+      <h3>Guía de Opciones y Futuros</h3>
+      <p>Explica con sencillez y con ejemplos qué son los derivados, los futuros y las opciones, y qué riesgos tienen.</p>
+      <span class="read-go">Abrir la guía (PDF) ↗</span>
+    </a>
+    <a class="read" href="https://www.bolsasymercados.es/dam/descargas/estudios/manual-basico-para-operar-opciones-meff-es.pdf" target="_blank" rel="noopener">
+      <span class="read-src">MEFF (BME) · PDF</span>
+      <h3>Manual básico para operar con opciones</h3>
+      <p>Da un paso más: prima, delta, volatilidad, garantías y una veintena de estrategias explicadas con gráficos. Los ejemplos son del mercado español, pero los conceptos sirven para cualquier mercado.</p>
+      <span class="read-go">Abrir el manual (PDF) ↗</span>
+    </a>
+  </div>
+  <p class="start-after">Cuando los termines, este libro es el siguiente paso.</p>
 </section>
 
 <div class="quote-divider">
