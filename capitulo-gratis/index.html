@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Capítulo 7 gratis: cuándo cerrar una opción que va ganando – No queda otra opción</title>
+  <meta name="description" content="El capítulo 7 de «No queda otra opción», entero y gratis: cuándo recoger el beneficio de una opción vendida, la regla del 50 % y los 21 días, y qué hacer con la orden de cierre."/>
+  <meta property="og:title" content="Capítulo 7 gratis: cuándo cerrar una opción que va ganando"/>
+  <meta property="og:description" content="El capítulo 7 de «No queda otra opción», entero y sin pedir el correo: la regla del 50 % y los 21 días, qué tiene estudio detrás y qué no."/>
+  <meta property="og:image" content="https://noquedaotraopcion.com/libro/og_libro.jpg"/>
+  <meta property="og:url" content="https://noquedaotraopcion.com/capitulo-gratis/"/>
+  <meta property="og:type" content="article"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <link rel="canonical" href="https://noquedaotraopcion.com/capitulo-gratis/"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/svg+xml" href="/favicon-nqoo.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <style>
+    :root,[data-theme="light"]{
+      --bg:#FFFBEB; --surface:rgba(255,255,255,0.6); --surface2:#FFF6D6;
+      --line:rgba(30,26,20,0.11); --line-soft:rgba(30,26,20,0.07);
+      --text:#1c1a14; --muted:#7a6e55; --faint:#a89880;
+      --primary:#FF6719; --primary-h:#e55610;
+      --shadow:0 16px 48px rgba(30,20,10,0.10);
+      --serif:'Instrument Serif',Georgia,serif;
+      --sans:'Inter',system-ui,sans-serif;
+      --ease:180ms cubic-bezier(0.16,1,0.3,1);
+      --nav-h:68px;
+    }
+    [data-theme="dark"]{
+      --bg:#151310; --surface:rgba(255,255,255,0.04); --surface2:#1e1b16;
+      --line:rgba(245,235,220,0.11); --line-soft:rgba(245,235,220,0.06);
+      --text:#ede7d9; --muted:#b8aa96; --faint:#8a7d6a;
+      --primary:#ff8c4a; --primary-h:#ff7733;
+      --shadow:0 18px 48px rgba(0,0,0,0.30);
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    html{scroll-behavior:smooth;}
+    body{
+      font-family:var(--sans);font-size:1rem;line-height:1.7;
+      color:var(--text);min-height:100vh;
+      background:
+        radial-gradient(circle at 8% 6%,rgba(255,103,25,0.08),transparent 28%),
+        radial-gradient(circle at 92% 12%,rgba(255,103,25,0.05),transparent 22%),
+        var(--bg);
+    }
+    img{display:block;max-width:100%;}
+    a{text-decoration:none;color:inherit;}
+    button{font:inherit;border:0;background:none;color:inherit;cursor:pointer;}
+    :focus-visible{outline:2px solid var(--primary);outline-offset:3px;}
+
+    .nav{position:sticky;top:0;z-index:40;backdrop-filter:blur(16px);background:color-mix(in srgb,var(--bg) 88%,transparent);border-bottom:1px solid var(--line-soft);}
+    .nav-in{max-width:1100px;margin:0 auto;padding:0 2rem;display:flex;justify-content:space-between;align-items:center;min-height:68px;}
+    .nav-brand{display:flex;align-items:center;gap:.7rem;font-weight:700;font-size:.95rem;flex-shrink:0;}
+    .nav-ico{width:32px;height:32px;border-radius:8px;background:var(--primary);display:grid;place-items:center;flex-shrink:0;}
+    .nav-links{display:flex;align-items:center;gap:1rem;}
+    .nav-a{font-size:.85rem;color:var(--muted);transition:color var(--ease);}
+    .nav-a:hover{color:var(--primary);}
+    .nav-a.active{color:var(--primary);font-weight:600;}
+    .theme-btn{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--surface);display:grid;place-items:center;transition:all var(--ease);}
+    .theme-btn:hover{transform:translateY(-1px);}
+
+    /* HERO DEL LIBRO */
+    .book-hero{max-width:1100px;margin:0 auto;padding:3.5rem 2rem 3rem;display:grid;grid-template-columns:1fr 360px;gap:4.5rem;align-items:center;}
+    .kicker{display:inline-flex;align-items:center;gap:.5rem;font-size:.72rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--primary);margin-bottom:1rem;}
+    .kicker::before{content:'';width:24px;height:2px;background:var(--primary);border-radius:2px;}
+    h1{font-family:var(--serif);font-size:clamp(2.6rem,5.2vw,4.4rem);font-weight:400;line-height:1.02;letter-spacing:-0.02em;margin-bottom:.9rem;}
+    h1 em{font-style:italic;color:var(--primary);}
+    .book-sub{font-size:1.15rem;font-weight:500;line-height:1.5;margin-bottom:1.2rem;}
+    .book-lead{color:var(--muted);max-width:56ch;line-height:1.85;margin-bottom:1.6rem;}
+    .badge{display:inline-flex;align-items:center;gap:.35rem;padding:.28rem .75rem;border-radius:999px;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;width:fit-content;background:rgba(255,103,25,0.10);color:var(--primary);border:1px solid rgba(255,103,25,0.25);margin-bottom:1.2rem;}
+    .actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.4rem;}
+    .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.5rem;border-radius:999px;font-weight:700;font-size:.92rem;transition:all var(--ease);}
+    .btn--primary{background:var(--primary);color:#fff;}
+    .btn--primary:hover{background:var(--primary-h);transform:translateY(-1px);box-shadow:var(--shadow);}
+    [data-theme="dark"] .btn--primary{color:#151310;}
+    .btn--ghost{border:1px solid var(--line);background:var(--surface);color:var(--text);}
+    .btn--ghost:hover{border-color:var(--primary);color:var(--primary);transform:translateY(-1px);}
+    .fine{font-size:.76rem;line-height:1.6;color:var(--faint);max-width:60ch;}
+
+    .book-cover{justify-self:center;width:100%;max-width:360px;}
+    .book-cover img{width:100%;height:auto;aspect-ratio:5/8;border-radius:6px;box-shadow:var(--shadow);border:1px solid var(--line);}
+
+    /* CONTENIDO */
+    .sec{max-width:1100px;margin:0 auto;padding:0 2rem 3.5rem;}
+    .sec-k{font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--primary);margin-bottom:.6rem;}
+    .sec h2{font-family:var(--serif);font-size:clamp(1.7rem,3vw,2.4rem);font-weight:400;line-height:1.1;letter-spacing:-0.02em;margin-bottom:1.6rem;}
+    .parts{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;}
+    .part{border:1px solid var(--line);border-radius:20px;padding:1.8rem 1.8rem 1.6rem;background:var(--surface);display:flex;flex-direction:column;gap:.7rem;}
+    .part-n{font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--primary);}
+    .part h3{font-family:var(--serif);font-size:1.5rem;font-weight:400;line-height:1.1;}
+    .part p{color:var(--muted);font-size:.9rem;line-height:1.7;}
+    .part ul{list-style:none;display:flex;flex-direction:column;gap:.35rem;}
+    .part li{color:var(--muted);font-size:.88rem;line-height:1.55;padding-left:1.1rem;position:relative;}
+    .part li::before{content:'';position:absolute;left:0;top:.62em;width:6px;height:2px;background:var(--primary);border-radius:2px;}
+    .extras{margin-top:1.25rem;border:1px solid var(--line);border-radius:20px;padding:1.5rem 1.8rem;background:var(--surface2);color:var(--muted);font-size:.92rem;line-height:1.8;}
+
+    .fit{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;}
+    .fit-card{border:1px solid var(--line);border-radius:20px;padding:1.8rem;background:var(--surface);}
+    .fit-card h3{font-family:var(--serif);font-size:1.4rem;font-weight:400;margin-bottom:.7rem;}
+    .fit-card p{color:var(--muted);font-size:.92rem;line-height:1.8;}
+
+    .start-lead{color:var(--muted);max-width:68ch;line-height:1.85;margin-bottom:1.6rem;}
+    .reads{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;}
+    .read{border:1px solid var(--line);border-radius:20px;padding:1.8rem;background:var(--surface);display:flex;flex-direction:column;gap:.6rem;transition:border-color var(--ease),transform var(--ease);}
+    .read:hover{border-color:var(--primary);transform:translateY(-1px);}
+    .read-src{font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--primary);}
+    .read h3{font-family:var(--serif);font-size:1.4rem;font-weight:400;line-height:1.15;}
+    .read p{color:var(--muted);font-size:.92rem;line-height:1.75;}
+    .read-go{margin-top:auto;padding-top:.4rem;font-size:.85rem;font-weight:600;color:var(--primary);}
+    .start-after{margin-top:1.25rem;color:var(--muted);font-size:.92rem;}
+
+    .quote-divider{max-width:680px;margin:0 auto;padding:0 2rem 4rem;text-align:center;}
+    .quote-divider blockquote{font-family:var(--serif);font-size:clamp(1.3rem,2.4vw,1.9rem);font-style:italic;color:var(--muted);line-height:1.45;border:none;padding:0;}
+    .quote-divider blockquote::before{content:'';display:block;width:32px;height:2px;background:var(--primary);border-radius:2px;margin:0 auto 1.5rem;}
+
+    .cta-container{max-width:1100px;margin:0 auto 5rem;padding:0 2rem;}
+    .cta{padding:3rem 2rem;background:var(--surface2);border:1px solid var(--line);border-radius:24px;text-align:center;}
+    .cta h2{font-family:var(--serif);font-size:clamp(1.8rem,3vw,2.4rem);font-weight:400;margin-bottom:.8rem;}
+    .cta p{color:var(--muted);margin-bottom:1.6rem;}
+    .cta .actions{justify-content:center;margin-bottom:0;}
+    .cta .fine{margin:1.5rem auto 0;}
+
+    .also{max-width:1100px;margin:0 auto 4.5rem;padding:0 2rem;text-align:center;}
+    .also p{max-width:62ch;margin:0 auto;font-size:.88rem;line-height:1.75;color:var(--faint);}
+    .also a{color:var(--muted);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line);transition:color var(--ease);}
+    .also a:hover{color:var(--primary);}
+
+    footer{border-top:1px solid var(--line-soft);padding:2rem;}
+    .foot-in{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;}
+    .foot-brand{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:.9rem;}
+    .foot-links{display:flex;gap:1.5rem;flex-wrap:wrap;}
+    .foot-links a{font-size:.82rem;color:var(--muted);transition:color var(--ease);}
+    .foot-links a:hover{color:var(--primary);}
+    .foot-copy{font-size:.78rem;color:var(--faint);}
+
+    @media(max-width:900px){
+      .book-hero{grid-template-columns:1fr;gap:2.5rem;padding-top:2.5rem;}
+      .book-cover{order:-1;max-width:260px;}
+      .parts,.fit,.reads{grid-template-columns:1fr;}
+    }
+
+    /* Hamburguesa */
+    .nav-toggle{display:none;width:40px;height:40px;border-radius:8px;border:1px solid var(--line);background:var(--surface);place-items:center;color:var(--text);transition:background var(--ease);flex-shrink:0;}
+    .nav-toggle:hover{background:var(--surface2);}
+    @media(max-width:720px){
+      .nav-in{padding:0 1.25rem;}
+      .book-hero,.sec,.cta-container,.also{padding-left:1.25rem;padding-right:1.25rem;}
+      .nav-toggle{display:grid;}
+      .nav-links{
+        display:none;position:absolute;top:var(--nav-h);left:0;right:0;
+        flex-direction:column;align-items:stretch;gap:0;
+        padding:.75rem 1.25rem 1.25rem;
+        background:color-mix(in srgb,var(--bg) 96%,transparent);
+        backdrop-filter:blur(20px);
+        border-bottom:1px solid var(--line-soft);
+        box-shadow:0 8px 32px rgba(30,20,10,0.08);
+      }
+      .nav-links.is-open{display:flex;}
+      .nav-a{font-size:.95rem;padding:.75rem .5rem;border-bottom:1px solid var(--line-soft);color:var(--text);}
+      .nav-a:last-of-type{border-bottom:none;}
+      .nav-a:hover{color:var(--primary);background:none;}
+      .nav-links .theme-btn{margin-top:.75rem;width:100%;border-radius:8px;font-size:.85rem;gap:.5rem;color:var(--muted);}
+      .nav-in > .theme-btn{display:none;}
+    }
+      /* Logo NQOO: versión clara u oscura según el tema */
+    .nav-brand img,.foot-brand img{display:block;width:auto;}
+    .nav-brand img{height:28px;}
+    .foot-brand img{height:22px;}
+    .logo-oscuro{display:none !important;}
+    [data-theme="dark"] .logo-claro{display:none !important;}
+    [data-theme="dark"] .logo-oscuro{display:block !important;}
+  
+    /* CAPÍTULO GRATIS */
+    .ch-hero{max-width:760px;margin:0 auto;padding:3.5rem 2rem 1.5rem;}
+    .ch-hero h1{font-size:clamp(2.3rem,4.6vw,3.6rem);}
+    .ch-intro{color:var(--muted);line-height:1.85;margin-bottom:.9rem;}
+    .ch-intro em{color:var(--text);}
+    .chapter{max-width:760px;margin:0 auto;padding:1rem 2rem 2.5rem;font-size:1.06rem;line-height:1.85;}
+    .chapter .ch-n{font-size:.72rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--primary);margin:1.5rem 0 .4rem;}
+    .chapter .ch-t{font-family:var(--serif);font-size:clamp(2rem,3.6vw,2.8rem);font-weight:400;line-height:1.05;margin-bottom:.3rem;}
+    .chapter .ch-s{font-family:var(--serif);font-style:italic;font-size:1.35rem;color:var(--muted);margin-bottom:2rem;}
+    .chapter h2{font-family:var(--serif);font-size:clamp(1.5rem,2.6vw,1.95rem);font-weight:400;line-height:1.15;margin:2.6rem 0 .9rem;}
+    .chapter p{margin-bottom:1.1rem;}
+    .chapter ol{margin:0 0 1.2rem 1.4rem;}
+    .chapter ol li{margin-bottom:.35rem;padding-left:.3rem;}
+    .chapter ol li::marker{color:var(--primary);font-weight:700;}
+    .box{margin:1.8rem 0;padding:1.4rem 1.6rem;border:1px solid rgba(255,103,25,0.28);border-left:4px solid var(--primary);border-radius:14px;background:var(--surface2);font-size:1rem;line-height:1.75;}
+    .box--meff{border-color:var(--line);border-left-color:var(--muted);}
+    .box-k{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--primary);margin-bottom:.6rem;}
+    .box--meff .box-k{color:var(--muted);}
+    .box p{margin-bottom:.7rem;}.box p:last-child{margin-bottom:0;}
+    .ch-end{max-width:760px;margin:0 auto 4.5rem;padding:0 2rem;}
+    .ch-end .cta{text-align:left;padding:2rem;}
+    .ch-end .cta p{margin-bottom:0;color:var(--text);font-size:1.05rem;}
+    .ch-end a.lk{color:var(--primary);font-weight:600;text-decoration:underline;text-underline-offset:3px;}
+    @media(max-width:720px){.ch-hero,.chapter,.ch-end{padding-left:1.25rem;padding-right:1.25rem;}.chapter{font-size:1rem;}}
+  </style>
+</head>
+<body>
+
+<a href="#contenido" style="position:absolute;left:1rem;top:-3rem;background:var(--primary);color:#fff;padding:.75rem 1rem;border-radius:999px;z-index:50;font-size:.85rem;font-weight:600;transition:top .2s;" onfocus="this.style.top='1rem'" onblur="this.style.top='-3rem'">Saltar al contenido</a>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a class="nav-brand" href="/" aria-label="No Queda Otra Opción, inicio">
+      <img class="logo-claro" src="/logo-nqoo.svg" alt="No Queda Otra Opción" width="201" height="28">
+      <img class="logo-oscuro" src="/logo-nqoo-blanco.svg" alt="" aria-hidden="true" width="201" height="28">
+    </a>
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-panel">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+        <line x1="3" y1="6"  x2="21" y2="6" />
+        <line x1="3" y1="12" x2="21" y2="12"/>
+        <line x1="3" y1="18" x2="21" y2="18"/>
+      </svg>
+    </button>
+
+    <div class="nav-links" id="nav-panel" role="navigation" aria-label="Menú principal">
+      <a class="nav-a" href="https://www.youtube.com/@noquedaotraopcion" target="_blank" rel="noopener">YouTube</a>
+      <a class="nav-a" href="https://jaralm.substack.com" target="_blank" rel="noopener">Newsletter</a>
+      <a class="nav-a" href="https://x.com/NoQOtraOpcion" target="_blank" rel="noopener">Twitter / X</a>
+      <a class="nav-a" href="/mi-historia.html">Mi historia</a>
+      <a class="nav-a" href="/libro/">Libro</a>
+      <a class="nav-a" href="mailto:joseantonio@noquedaotraopcion.com">Contacto</a>
+      <a class="nav-a" href="/recursos/recursos.html">Recursos</a>
+      <button class="theme-btn" data-theme-toggle aria-label="Cambiar modo"></button>
+    </div>
+  </div>
+</nav>
+
+<main id="contenido">
+
+<section class="ch-hero">
+  <div class="kicker">Capítulo gratis</div>
+  <h1>Cuándo cerrar una opción que va <em>ganando</em></h1>
+  <p class="ch-intro">Este es el capítulo 7 de <em>No queda otra opción. Manual práctico para vender opciones con método</em>, entero y tal como está en el libro. Trata de la posición que va bien: cuándo se recoge el beneficio, por qué no se espera a cobrar todo el crédito y qué hacer con la orden de cierre.</p>
+  <p class="ch-intro">Cita otros capítulos del libro; lo he dejado así para que leas exactamente lo que hay dentro.</p>
+</section>
+
+<article class="chapter">
+  <div class="ch-n">Capítulo 7</div>
+  <div class="ch-t">Cierre</div>
+  <div class="ch-s">cuándo recoger el beneficio</div>
+<p>El capítulo anterior se ocupaba de la posición que da trabajo. Este trata de la otra, la que va bien, y la pregunta parece más fácil de lo que es: cuándo se cierra. En una opción vendida el beneficio máximo se conoce desde el primer día, porque es el crédito cobrado, y la tentación es esperar a cobrarlo entero. Casi todo lo que sigue explica por qué no se espera.</p>
+<p>Es un capítulo corto. Tiene una regla con estudio detrás, la del objetivo de beneficio, y un puñado de señales de tastytrade que no lo tienen y que asumo. Como en el capítulo 6, te iré diciendo cuál es cuál.</p>
+<h2>Cuatro maneras de salir</h2>
+<p>El libro de Julia Spina compara cuatro formas de gestionar una posición de prima vendida y las ordena por lo que más debería importarte, que es la pérdida extrema que deja cada una. De más a menos:</p>
+<ol><li>Mantener hasta el vencimiento.</li><li>Cerrar al alcanzar un objetivo de beneficio, entre el 50 % y el 75 % del crédito cobrado.</li><li>Cerrar con un límite de pérdida de dos veces el crédito.</li><li>Cerrar a 21 días del vencimiento.</li></ol>
+<p>Dos ya las conoces. Los 21 días y el límite de pérdida son materia del capítulo 6, y la primera, no hacer nada, es justo lo que el método quiere evitar. Falta la segunda, y con ella la conclusión del libro: lo que mejor funciona es combinar criterios. Cerrar a 21 días o al 50 % del crédito, lo que llegue antes, es la combinación que deja el mejor equilibrio entre una probabilidad de acierto alta, una variabilidad moderada y una exposición moderada a la pérdida extrema.</p>
+<aside class="box"><div class="box-k">La regla</div><p>Una posición de prima vendida se cierra cuando ha ganado la mitad del crédito cobrado o cuando llega a 21 días del vencimiento, lo que ocurra antes. Vendida a 1, se recompra a 0,50. Los estudios de tastylive apuntan a esa combinación como la de mejor equilibrio entre acierto, variabilidad y pérdida extrema. Yo cierro entre el 50 % y el 65 %, o a 21 días.</p></aside>
+<h2>Por qué la mitad y no todo</h2>
+<p>Porque lo que queda por ganar se encoge y lo que puedes perder no. Al abrir, la operación arriesga más de lo que puede ganar, y eso ya lo sabías: es el precio de la probabilidad alta. Pero la proporción no se queda quieta. Cada dólar que la posición gana es un dólar menos que le queda por dar, mientras que el camino hasta una pérdida seria sigue igual de abierto.</p>
+<p>Piensa en la posición cuando ya ha ganado la mitad. Lo que le queda por dar es la mitad que al principio. Lo que puede quitarte es lo mismo que el primer día, más lo que ya llevas ganado, que también está en juego. Seguir dentro es aceptar una operación con una proporción entre riesgo y premio bastante peor que la que abriste, y que no abrirías si te la ofrecieran hoy.</p>
+<p>La segunda mitad se puede ganar, claro. Pero para ganarla dejas en la mesa todo lo que ya tenías, durante el tramo en que la gamma crece y la posición se vuelve más nerviosa. Es el mismo argumento de los 21 días, medido en dinero en lugar de en tiempo.</p>
+<p>Y tiene el mismo efecto secundario, que es bueno: cerrar libera la garantía para la operación siguiente. El método vive de repetir muchas operaciones pequeñas, y una posición que ya ha dado la mitad ocupa el mismo capital que el primer día para dar la mitad que al principio.</p>
+<h2>El 50 % y los 21 días hacen casi el mismo trabajo</h2>
+<p>Un estudio de tastylive sobre doce años de strangles abiertos a 45 días midió las dos salidas por separado. En los de 16 de delta, gestionar al 50 % cierra de media unos tres días antes que gestionar a 21 días, y deja un resultado medio por operación un 20 % menor. Tom y Tony lo dan por equivalente. Uno de los dos prefiere los 21 días por sencillez. El otro considera prudente recoger pronto, porque un 50 % que ha llegado deprisa también puede darse la vuelta deprisa. El estudio no declara subyacente ni costes, así que lo cuento como apoyo y nada más.</p>
+<p>La consecuencia práctica es tranquilizadora: no hay que afinar. Las dos reglas llevan casi al mismo sitio, y lo que importa es tener las dos puestas y aplicarlas siempre.</p>
+<p>Sobre cuánto apurar, nadie se va muy lejos. El libro de Spina sitúa el objetivo entre el 50 % y el 75 % del crédito. Tony cierra antes, cuando alcanza entre el 25 % y el 50 % del beneficio máximo. Y en la mesa de tastytrade un objetivo del 80 % lo consideran demasiado alto: mejor gestionar antes.</p>
+<p>Yo cierro entre el 50 % y el 65 %. Alguna vez apuro algo más, cuando a la posición le queda tan poco valor que la comisión de recomprarla pesa demasiado sobre lo que recojo. Es una excepción de costes, no una forma de pedirle más a la operación.</p>
+<h2>Cuánto tarda en llegar</h2>
+<p>Menos de lo que parece. En ese mismo estudio, en el tramo de volatilidad más habitual, con el IVR entre 25 y 50, un strangle de 16 de delta gestionado al 50 % estuvo abierto unos 17 días de mediana. Y el día de máximo beneficio de un strangle a 45 días cae, de media, también 17 días después de la entrada; en algo más de una de cada cuatro operaciones llega entre la primera y la segunda semana.</p>
+<p>De ahí sale una idea útil y una tentación. La idea es contar también los días que llevas dentro, no solo los que faltan: si una operación va a funcionar, suele haberlo hecho en unas tres semanas. La tentación es convertir el día 17 en una regla de salida, y no lo es. El día del máximo solo se conoce después, y que la media caiga ahí no significa que cerrar siempre ese día sea lo mejor.</p>
+<p>El estudio trae además un resultado que va contra la intuición. Con la volatilidad implícita más alta al entrar no se llega antes al 50 %. El crédito es mayor, así que la mitad del crédito también es más dinero, y cuesta lo mismo de recorrer. Lo que sube con la volatilidad es el resultado en dólares, no la velocidad.</p>
+<p>Lo que sí cambia la velocidad es lo que haga la volatilidad después de abrir. Ya viste en el capítulo 0 lo que pesa: una subida de cinco puntos de volatilidad implícita se lleva casi tres semanas de theta. A la inversa funciona igual. Un 50 % rápido casi nunca lo trae el tiempo: lo trae una caída de la volatilidad, que es precisamente lo que buscabas al vender con el IVR alto. Y si la volatilidad sube, el objetivo no llega antes de la fecha, y entonces mandan los 21 días. Por eso la regla tiene dos patas: cada una cubre el caso en que la otra no salta.</p>
+<h2>Sobre qué se mide</h2>
+<p>Tres precisiones para que el porcentaje signifique siempre lo mismo.</p>
+<p>Sobre el crédito cobrado. El 50 % es la mitad de lo que ingresaste al abrir. En las estructuras cuyo beneficio máximo teórico es mayor que el crédito, como algunas de las que verás en la Parte II, el objetivo sigue midiéndose sobre el crédito y no sobre ese máximo.</p>
+<p>Sobre el crédito original. Si has ajustado la posición, el objetivo no se recalcula con lo cobrado en los rolos. Ya lo viste en el capítulo 6: después de rolar con la posición en pérdidas, el primer objetivo es volver a cero.</p>
+<p>Sobre la posición entera. Un strangle ha ganado el 50 % cuando recomprar las dos patas cuesta la mitad de lo que se cobró por las dos. Que una de ellas ya no valga casi nada no cambia la cuenta, ni es motivo para cerrarla suelta: la estructura sale como entró.</p>
+<p>La regla está estudiada sobre strangles y es la que aplico también a la put vendida. Cuando una estructura tiene un objetivo distinto, su ficha de la Parte II lo dice. Y en el iron condor, como viste en el capítulo 3, el rozamiento de las alas hace que a 21 días muchas veces no se haya llegado a la mitad: ahí es frecuente que mande la fecha y no el porcentaje.</p>
+<h2>Las demás señales para cerrar</h2>
+<p>El 50 % y los 21 días son los dos disparadores principales, pero no los únicos. La mesa de tastytrade maneja una lista de señales de salida, y algunas ya te sonarán, porque Tom las pone por delante antes de defender una posición. Allí servían para decidir si merecía la pena pelear por una perdedora. Aquí sirven para no quedarse en una ganadora por inercia. Las asumo todas menos una, y empiezo por esa.</p>
+<p>La volatilidad ya no está cara. Vendiste porque el IVR decía que la prima pagaba más de lo normal. En tastytrade proponen cerrar cuando el IVR baja de 30; hay quien dentro de la misma mesa lo deja en 25, y Tom ha dicho de pasada que él cubre por debajo de 20. Yo no la aplico. Para mí el IVR es una regla de entrada: decide si abro, y a 21 días decide si vuelvo a abrir, como viste en el capítulo 6. Una posición que ya está en marcha no la cierro solo porque el IVR haya bajado. Además, casi nunca hace falta: una volatilidad que cae deprisa suele traer el 50 % antes de tiempo, y entonces cierro por el objetivo.</p>
+<p>Ha cambiado la idea con la que entraste. Si abriste pensando que el precio se quedaría en un rango y ya no lo piensas, la posición se cierra, gane o pierda. Tom reconoce que cuesta, porque nadie cambia de opinión con gusto, y añade un consejo: no fuerces la posición que tienes para que exprese la idea contraria. Se cierra, y la idea nueva se monta como una operación nueva, con la estructura que le corresponda.</p>
+<p>El capital rinde más en otro sitio. Una posición a la que le queda poco por ganar ocupa la misma garantía que una recién abierta. Si tienes una oportunidad mejor y no te sobra capital, la que cede el sitio es la que ya ha hecho casi todo su trabajo.</p>
+<p>¿La abrirías ahora? Es una pregunta de Scott para sus operaciones intradía que Tony aplica a cualquier posición abierta, y resume las tres anteriores. Mira la posición como si no fuera tuya, con el precio, el plazo y el crédito que le quedan hoy. Si no la abrirías tal como está, ciérrala. El caso típico es la opción vendida que ya solo vale unos céntimos: nadie vendería una opción por diez centavos inmovilizando miles de dólares de garantía, y mantenerla es exactamente eso.</p>
+<p>Hay unos resultados por delante. Lo adelanté en el capítulo 6: Tom cierra la prima vendida con unos resultados dentro del plazo unas dos semanas antes del anuncio, antes de que la volatilidad empiece a hincharse. Según mi criterio, ninguna posición pasa abierta por unos resultados, haya ganado lo que haya ganado: la cierro, como muy tarde, antes de la fecha. El capítulo 9 lo desarrolla.</p>
+<aside class="box"><div class="box-k">La regla</div><p>Además del 50 % y de los 21 días, cierro una posición de prima vendida cuando ha cambiado la idea con la que entré o cuando ya no la abriría tal como está, y nunca la dejo pasar por unos resultados. Son señales de la mesa de tastytrade, sin estudio detrás, y las asumo. La del IVR por debajo de 30, que ellos usan también para salir, yo la reservo para entrar. Ante la duda, mejor cerrar pronto que tarde.</p></aside>
+<h2>En plazos cortos: la mitad del tiempo</h2>
+<p>Los 21 días son, en el fondo, la mitad de la vida de una operación de 45. En tastytrade extienden esa proporción a los plazos cortos: la duración óptima de una posición de prima vendida ronda la mitad del tiempo que tenía al abrirla.</p>
+<p>Para una opción semanal vendida el lunes, eso es cerrar hacia el mediodía del miércoles. Si se vendió el viernes anterior, el martes o el miércoles a primera hora. Y para una opción que vence el mismo día, unas tres horas después de la apertura. Son horarios de tastytrade, coherentes con la regla de los 21 días, pero sin un estudio propio para estos plazos. La operativa intradía tiene además sus propios objetivos de beneficio, más bajos, y está en el capítulo 10.</p>
+<h2>¿Mecánico o a ojo?</h2>
+<p>Se lo preguntaron a Tom y a Scott directamente, y contestaron cosas distintas. Scott dice que su toma de beneficios es mecánica y que su criterio principal es el tiempo: si la posición ha ido a favor con el paso de los días, cierra, y si no, se plantea rolar. Tom dice lo contrario de sí mismo: le da igual llevar una posición veinte minutos que veinte días, solo le importa que el precio se haya movido a su favor, y el tiempo no empieza a pesarle hasta que entra en los 21 días. En lo único que coinciden es en la defensa: rolar el lado no atacado es, para los dos, casi automático.</p>
+<p>No se pusieron de acuerdo, y no hace falta que lo hagan. Tom lleva décadas mirando precios y una cartera de cien posiciones, y puede permitirse decidir a ojo cuándo ya está bien. Para quien empieza a aplicar el método, y para quien lo quiere aplicar igual todos los meses, prefiero la versión mecánica: el porcentaje y la fecha se ven en la pantalla y no dependen de cómo haya ido el día. Es el mismo motivo por el que en el capítulo 6 elegí la defensa de Tony.</p>
+<h2>«Que una ganadora no se convierta en perdedora»</h2>
+<p>Es una de las frases más repetidas del oficio, y Tom la considera, en general, una regla ridícula. Su argumento es de probabilidad. Una operación con una delta cercana a 50 pasa casi con seguridad, en algún momento de su vida, tanto por terreno de ganancia como de pérdida. Casi toda ganadora fue antes perdedora, y casi toda perdedora fue antes ganadora, así que exigir que eso no ocurra nunca es pedirle a las opciones algo que no pueden dar. Si quieres vivir con una regla, dice, que sea la otra: no añadas capital a una operación que pierde. Es el principio que ya tienes en el capítulo 6.</p>
+<p>Tony no lo ve igual. Cuando alcanza su objetivo, cierra, y no se queda en una operación porque esté funcionando. Y admite sin problema que, pese a eso, alguna vez ha convertido una ganadora en perdedora por no haber cerrado antes.</p>
+<p>Creo que los dos tienen razón en lo suyo. Tom la tiene en que un beneficio pequeño no se puede proteger: si cierras cada posición en cuanto retrocede desde su mejor momento, no dejas trabajar a ninguna. Tony la tiene en que un objetivo alcanzado sí se puede recoger. La regla de este capítulo se queda con las dos cosas. No promete que una posición en verde no vaya a acabar en rojo. Fija el punto a partir del cual dejas de pedirle más.</p>
+<h2>No midas el cierre con lo que pasó después</h2>
+<p>Vas a cerrar al 50 % y, muchas veces, vas a ver cómo la opción que recompraste vence sin valor. No es mala suerte: está en los números. Mantener hasta el vencimiento acierta algo más y gana más por operación, como viste en el capítulo 6. Quien cierra pronto renuncia a ese dinero a propósito, a cambio de menos de la mitad de variabilidad y de pérdida extrema. Si cada cierre se juzga comparándolo con el mejor cierre posible visto después, todos parecen prematuros.</p>
+<p>En tastytrade lo formulan como dos hábitos. El primero, cerrar por defecto antes que tarde. El segundo, no juzgar una decisión por su resultado: comparar a toro pasado tu salida con la salida óptima no mejora la siguiente decisión y sí estropea la disciplina, porque la próxima vez esperarás un poco más. La pregunta útil después de cerrar no es cuánto habrías ganado de más. Es si cerraste donde habías dicho que cerrarías.</p>
+<aside class="box"><div class="box-k">En la práctica</div><p><strong>El precio de recompra.</strong> Apunta el crédito al abrir, como en el capítulo 6. La mitad de esa cifra es el precio al que recompras la combinación. La plataforma te da el resultado en dólares; el porcentaje lo calculas tú.</p><p><strong>La orden de cierre.</strong> Como la de apertura: la combinación entera, con precio límite y nunca a mercado. Yo la dejo puesta desde el primer día: una orden limitada de recompra al precio objetivo, válida hasta que se cancele, para que el cierre se ejecute solo. No por eso dejo de vigilar la posición.</p><p><strong>Cancela la orden si cierras por otro camino.</strong> Si cierras antes por cualquier motivo, sea la fecha, un cambio de idea o unos resultados, o si ajustas la posición, la orden que dejaste puesta sigue viva. Si más adelante se ejecuta, recompras por segunda vez algo que ya no tienes vendido y te quedas con una posición comprada que no querías. Me ha pasado. Cerrar una posición incluye cancelar sus órdenes pendientes.</p><p><strong>La fecha.</strong> Al abrir, apunta también el día en que la posición llega a 21 días del vencimiento. Con el precio de recompra y esa fecha tienes las dos patas de la regla sin volver a calcular nada.</p><p><strong>Los céntimos.</strong> Si la combinación ya no vale casi nada y no consigues cerrarla entera, vale la primera excepción del capítulo 4: recomprar solo la opción vendida.</p></aside>
+<aside class="box box--meff"><div class="box-k">En MEFF</div><p>Cerrar al 50 % da por hecho que recompras a un céntimo del precio medio. En MEFF la horquilla puede llevarse una parte grande del beneficio que ibas a recoger: en mis mediciones, entre el 10 % y el 28 % de la prima en opciones del Mini IBEX a un 5 % fuera del dinero, y del orden de 9 euros por contrato sobre 53 de prima en una acción grande en el dinero. Haz la cuenta del 50 % con el precio al que de verdad puedes recomprar, no con el precio medio de la pantalla. El capítulo 13 lo trata entero.</p></aside>
+</article>
+
+<div class="ch-end">
+  <div class="cta">
+    <p>Si te ha servido, el resto del método está en el libro: <a class="lk" href="/libro/">noquedaotraopcion.com/libro</a></p>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <div class="foot-in">
+    <div class="foot-brand">
+      <img class="logo-claro" src="/logo-nqoo.svg" alt="No Queda Otra Opción" width="158" height="22">
+      <img class="logo-oscuro" src="/logo-nqoo-blanco.svg" alt="" aria-hidden="true" width="158" height="22">
+    </div>
+    <div class="foot-links">
+      <a href="https://www.youtube.com/@noquedaotraopcion" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://jaralm.substack.com" target="_blank" rel="noopener">Newsletter</a>
+      <a href="https://x.com/NoQOtraOpcion" target="_blank" rel="noopener">Twitter / X</a>
+      <a href="/mi-historia.html">Mi historia</a>
+      <a href="/libro/">Libro</a>
+      <a href="mailto:joseantonio@noquedaotraopcion.com">Contacto</a>
+      <a href="/recursos/recursos.html">Recursos</a>
+    </div>
+    <span class="foot-copy">© 2026 · noquedaotraopcion.com</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const root = document.documentElement;
+  const themeBtn = document.querySelector('[data-theme-toggle]');
+  const toggle   = document.querySelector('.nav-toggle');
+  const panel    = document.getElementById('nav-panel');
+
+  let t = localStorage.getItem('theme') ||
+          (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  root.setAttribute('data-theme', t);
+  function ic(v){
+    return v === 'light'
+      ? '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>'
+      : '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>';
+  }
+  if(themeBtn){ themeBtn.innerHTML=ic(t); themeBtn.addEventListener('click',function(){ t=t==='dark'?'light':'dark'; root.setAttribute('data-theme',t); themeBtn.innerHTML=ic(t); localStorage.setItem('theme',t); }); }
+
+  function closeMenu(){ panel.classList.remove('is-open'); toggle.setAttribute('aria-expanded','false'); toggle.innerHTML='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>'; }
+  function openMenu(){ panel.classList.add('is-open'); toggle.setAttribute('aria-expanded','true'); toggle.innerHTML='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="4" y1="4" x2="20" y2="20"/><line x1="20" y1="4" x2="4" y2="20"/></svg>'; }
+  if(toggle){ toggle.addEventListener('click',function(){ panel.classList.contains('is-open')?closeMenu():openMenu(); }); panel.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',closeMenu); }); document.addEventListener('click',function(e){ var dentro=e.composedPath().some(function(el){ return el.classList && el.classList.contains('nav'); }); if(!dentro) closeMenu(); }); }
+})();
+</script>
+</body>
+</html>
